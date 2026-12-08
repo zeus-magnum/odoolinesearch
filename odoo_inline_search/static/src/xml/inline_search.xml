@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+
+    <t t-inherit="web.X2ManyField" t-inherit-mode="extension" owl="1">
+        <xpath expr="//div[hasclass('o_cp_pager')]" position="before">
+            <div t-if="showInlineSearch"
+                 class="o_inline_search d-flex align-items-center"
+                 t-att-class="{ 'o_inline_search_open': inlineSearchState.open }"
+                 role="search">
+                <div t-if="inlineSearchState.open" class="input-group input-group-sm o_inline_search_group">
+                    <span class="input-group-text"><i class="fa fa-search"/></span>
+                    <input t-ref="inlineSearchInput"
+                           type="text"
+                           class="form-control o_inline_search_input"
+                           placeholder="Search lines..."
+                           t-att-value="inlineSearchState.input"
+                           t-on-input="onInlineSearchInput"
+                           t-on-keydown="onInlineSearchKeydown"/>
+                    <span t-if="inlineSearchState.loadingAll" class="input-group-text o_inline_search_loading" title="Loading all the lines...">
+                        <i class="fa fa-spinner fa-spin"/>
+                    </span>
+                    <span t-elif="inlineSearchState.query" class="input-group-text o_inline_search_count">
+                        <t t-esc="inlineSearchMatchCount"/> / <t t-esc="list.records.length"/>
+                    </span>
+                    <button type="button"
+                            class="btn btn-secondary o_inline_search_close"
+                            title="Close search"
+                            t-on-click.stop.prevent="closeInlineSearch">
+                        <i class="fa fa-times"/>
+                    </button>
+                </div>
+                <button t-else=""
+                        type="button"
+                        class="btn btn-secondary btn-sm o_inline_search_toggle"
+                        title="Search lines"
+                        aria-label="Search lines"
+                        t-on-click.stop.prevent="openInlineSearch">
+                    <span class="o_inline_search_toggle_label">Search</span>
+                    <i class="fa fa-search ms-1"/>
+                </button>
+            </div>
+        </xpath>
+    </t>
+
+</templates>
