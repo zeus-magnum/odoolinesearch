@@ -1,0 +1,44 @@
+.o_x2m_control_panel {
+    .o_inline_search {
+        // Closed state ("Search" button): first item, stuck to the left side
+        order: -1;
+        margin-left: 0;
+        margin-right: map-get($spacers, 2);
+
+        // Opened search bar: full width row below the buttons / pager
+        &.o_inline_search_open {
+            flex: 0 0 100%;
+            order: 10;
+            margin: map-get($spacers, 2) 0 0 0;
+
+            .o_inline_search_group {
+                width: 100%;
+            }
+        }
+
+        .o_inline_search_count {
+            white-space: nowrap;
+        }
+    }
+}
+
+// Sticky header for the embedded (one2many / many2many) lists of form views.
+// The list wrapper (.table-responsive) is the scroll container of its <thead>
+// (Odoo makes it `position: sticky; top: 0`), so the header can only stay fixed
+// when the lines scroll inside that wrapper: give it a max height.
+.o_form_view .o_field_x2many_list > .o_list_renderer {
+    @include media-only(screen) {
+        @include media-breakpoint-up(md) {
+            --o-inline-search-list-max-height: 65vh;
+
+            height: auto;
+            max-height: var(--o-inline-search-list-max-height);
+            overflow: auto;
+
+            .o_list_table > thead {
+                @include o-position-sticky(0);
+                z-index: var(--sticky-header-zindex, 1);
+            }
+        }
+    }
+}

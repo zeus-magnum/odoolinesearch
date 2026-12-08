@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+
+    <t t-inherit="web.X2ManyField" t-inherit-mode="extension">
+        <xpath expr="//div[hasclass('o_cp_pager')]" position="before">
+            <div t-if="this.showInlineSearch()"
+                 class="o_inline_search d-flex align-items-center"
+                 t-att-class="{ 'o_inline_search_open': this.inlineSearchState.open }"
+                 role="search">
+                <div t-if="this.inlineSearchState.open" class="input-group input-group-sm o_inline_search_group">
+                    <span class="input-group-text">
+                        <i class="oi" data-icon="search" role="img" aria-hidden="true"/>
+                    </span>
+                    <input t-ref="this.inlineSearchInputRef"
+                           type="text"
+                           class="form-control o_inline_search_input"
+                           placeholder="Search lines..."
+                           aria-label="Search lines"
+                           t-att-value="this.inlineSearchState.input"
+                           t-on-input="this.onInlineSearchInput"
+                           t-on-keydown="this.onInlineSearchKeydown"/>
+                    <span t-if="this.inlineSearchState.loadingAll"
+                          class="input-group-text o_inline_search_loading"
+                          title="Loading all the lines..."
+                          aria-label="Loading all the lines...">
+                        <span class="spinner-border spinner-border-sm" role="status" aria-hidden="true"/>
+                    </span>
+                    <span t-elif="this.inlineSearchState.query" class="input-group-text o_inline_search_count">
+                        <t t-out="this.inlineSearchMatchCount()"/> / <t t-out="this.list.records.length"/>
+                    </span>
+                    <button type="button"
+                            class="btn btn-secondary o_inline_search_close"
+                            title="Close search"
+                            aria-label="Close search"
+                            t-on-click.stop.prevent="this.closeInlineSearch">
+                        <i class="oi" data-icon="close" role="img" aria-hidden="true"/>
+                    </button>
+                </div>
+                <button t-else=""
+                        type="button"
+                        class="btn btn-secondary btn-sm o_inline_search_toggle"
+                        title="Search lines"
+                        aria-label="Search lines"
+                        t-on-click.stop.prevent="this.openInlineSearch">
+                    <span class="o_inline_search_toggle_label">Search</span>
+                    <i class="oi ms-1" data-icon="search" role="img" aria-hidden="true"/>
+                </button>
+            </div>
+        </xpath>
+    </t>
+
+</templates>
