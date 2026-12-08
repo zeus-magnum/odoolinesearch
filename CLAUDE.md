@@ -1,0 +1,2 @@
+1) Create a inline search module for odoo 20, refering /home/allwin/PycharmProjects/odoo18projects/odooapps. This module is created for odoo 18.0
+2) Odoo 20 code is in /home/allwin/PycharmProjects/OdooProjects/odoo 20
