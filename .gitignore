@@ -1,1 +1,16 @@
+# Claude
 CLAUDE.md
+.claude/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# IDE
+.idea/
+.vscode/
+
+# OS / editors
+.DS_Store
+*.swp
+*~
