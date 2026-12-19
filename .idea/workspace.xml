@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="bc69c3ef-3034-4d10-8678-26fb8417f7ab" name="Changes" comment="[UPD]-remove unnecessary files" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="EmbeddingIndexingInfo">
+    <option name="cachedIndexableFilesCount" value="13" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_BRANCH_BY_REPOSITORY">
+      <map>
+        <entry key="$PROJECT_DIR$" value="20.0" />
+      </map>
+    </option>
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0001048053511277" />
+      <entry key="MS500" value="1.1599840865279913" />
+      <entry key="S2" value="1.669385183413441" />
+      <entry key="S5" value="2.6719541174331853" />
+      <entry key="S10" value="4.452825233052849" />
+      <entry key="S30" value="7.402789573340121" />
+      <entry key="S60" value="8.573641950817443" />
+      <entry key="M2" value="9.25152106248544" />
+      <entry key="M5" value="9.691664058329524" />
+      <entry key="M10" value="9.844300034268667" />
+      <entry key="M15" value="9.895856452117885" />
+      <entry key="M30" value="9.94775565191437" />
+      <entry key="H1" value="9.973834533870159" />
+      <entry key="H2" value="9.98690642528696" />
+      <entry key="H4" value="9.993450499899552" />
+      <entry key="D1" value="9.998908039681842" />
+      <entry key="W1" value="9.999843996434382" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="0.0" />
+      <entry key="S60" value="0.0" />
+      <entry key="M2" value="0.0" />
+      <entry key="M5" value="0.0" />
+      <entry key="M10" value="0.0" />
+      <entry key="M15" value="0.0" />
+      <entry key="M30" value="0.0" />
+      <entry key="H1" value="0.0" />
+      <entry key="H2" value="0.0" />
+      <entry key="H4" value="0.0" />
+      <entry key="D1" value="0.0" />
+      <entry key="W1" value="0.0" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.9660347959364693" />
+      <entry key="MS500" value="1.151092917067652" />
+      <entry key="S2" value="1.6655070230845082" />
+      <entry key="S5" value="2.6682732788007404" />
+      <entry key="S10" value="4.4486328125900725" />
+      <entry key="S30" value="7.399935932746053" />
+      <entry key="S60" value="8.571909566301581" />
+      <entry key="M2" value="9.250564764187459" />
+      <entry key="M5" value="9.691257901693737" />
+      <entry key="M10" value="9.84409283681647" />
+      <entry key="M15" value="9.895717391368335" />
+      <entry key="M30" value="9.94768565349993" />
+      <entry key="H1" value="9.973799416995883" />
+      <entry key="H2" value="9.98688883735055" />
+      <entry key="H4" value="9.993441698546192" />
+      <entry key="D1" value="9.99890657176302" />
+      <entry key="W1" value="9.99984378670654" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 2,
+  "fromUser": false
+}]]></component>
+  <component name="ProjectId" id="3Ng6wH3FaQX46iV5rg6NjONp2Rf" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.MCP Project settings loaded": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "18.0",
+    "last_opened_file_path": "/home/allwin/PycharmProjects/myodooapps/odoolinesearch"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-245168a56dbd-c2ffad84badb-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-261.25134.203" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="bc69c3ef-3034-4d10-8678-26fb8417f7ab" name="Changes" comment="" />
+      <created>1797656599835</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1797656599835</updated>
+    </task>
+    <task id="LOCAL-00001" summary="[UPD]-remove unnecessary files">
+      <option name="closed" value="true" />
+      <created>1797656711480</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1797656711480</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="[UPD]-remove unnecessary files" />
+    <option name="LAST_COMMIT_MESSAGE" value="[UPD]-remove unnecessary files" />
+  </component>
+</project>
