@@ -9,7 +9,7 @@ the visible columns (char, text, numbers, dates, many2one, selection, tags...).
 The header of these lists stays fixed while scrolling their lines.
 """,
     "category": "Productivity",
-    "author": "",
+    "author": "Allwin",
     "license": "LGPL-3",
     "depends": ["web"],
     "data": [],
